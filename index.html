@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nexus Meltdown</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h2>NEXUS.exe</h2>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#" onclick="fakeNav()">Grades</a>
+      <a href="#" onclick="fakeNav()">Results</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Everything is fine 🙂</h1>
+    <p>Definitely not panicking right now</p>
+
+    <button onclick="showReality()">Check Reality</button>
+  </section>
+
+  <!-- Hidden Reality Section -->
+  <section id="reality">
+    <h2>Reality Check 💀</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Attendance 📉</h3>
+        <p>Critical level reached</p>
+      </div>
+
+      <div class="card">
+        <h3>Assignments 📚</h3>
+        <p>Stack overflow (real one)</p>
+      </div>
+
+      <div class="card">
+        <h3>Mental State 🧠</h3>
+        <p>Reboot required</p>
+      </div>
+    </div>
+
+    <button onclick="showSecret()">Try Fix</button>
+  </section>
+
+  <!-- Secret Section -->
+  <section id="secret">
+    <h2>System Response ❌</h2>
+    <p>Nothing worked. Good luck.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© Nexus — No refunds for bad life decisions</p>
+  </footer>
+
+  <script>
+    function showReality() {
+      document.getElementById("reality").style.display = "block";
+    }
+
+    function showSecret() {
+      document.getElementById("secret").style.display = "block";
+    }
+
+    function fakeNav() {
+      alert("Access Denied 😈");
+    }
+  </script>
+
+</body>
+</html>
